@@ -15,7 +15,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/Alamofire/Alamofire.git",
-            .upToNextMinor(from: "5.10.0")
+            .upToNextMinor(from: "5.12.0")
         ),
         .package(
             url: "https://github.com/onevcat/Kingfisher.git",
