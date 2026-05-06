@@ -19,7 +19,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/onevcat/Kingfisher.git",
-            .upToNextMinor(from: "8.5.0")
+            .upToNextMinor(from: "8.9.0")
         ),
     ],
     targets: [
